@@ -1,0 +1,6 @@
+{
+  "name": "Xpense Works",
+  "description": "Personal finance, expense tracker, investment log, daily tasks, and monthly work planner with offline Room storage and Firebase cloud backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
